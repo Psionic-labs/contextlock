@@ -1,10 +1,6 @@
-# contextlock
+# ![contextlock](assets/contextlock-logo.png)
 
 [![CI](https://github.com/Psionic-labs/contextlock/actions/workflows/ci.yml/badge.svg)](https://github.com/Psionic-labs/contextlock/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/contextlock.svg)](https://pypi.org/project/contextlock/) [![PyPI downloads](https://img.shields.io/pypi/dm/contextlock.svg)](https://pypistats.org/packages/contextlock) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/contextlock/) [![License](https://img.shields.io/pypi/l/contextlock.svg)](LICENSE)
-
-<p align="center">
-  <img src="assets/contextlock-mascot.svg" alt="contextlock mascot, a padlock holding a magnifying glass and a manifest" width="180">
-</p>
 
 contextlock lists the files a coding agent loads from a repository. Those files are MCP servers, skills, hooks, settings, and instruction files for Claude Code, Cursor, VS Code, GitHub Copilot, Codex, and `AGENTS.md`. The program reads the files. It does not run them, and it does not make network calls.
 
