@@ -2,9 +2,9 @@
 
 [![CI](https://github.com/Psionic-labs/contextlock/actions/workflows/ci.yml/badge.svg)](https://github.com/Psionic-labs/contextlock/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/contextlock.svg)](https://pypi.org/project/contextlock/) [![PyPI downloads](https://img.shields.io/pypi/dm/contextlock.svg)](https://pypistats.org/packages/contextlock) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/contextlock/) [![License](https://img.shields.io/pypi/l/contextlock.svg)](LICENSE)
 
-A one-line edit to `.mcp.json` can change which MCP server version your coding agent launches. ContextLock shows the old and new launch arguments in the pull request and fails the GitHub check when they differ from the committed `agentbom.lock`.
+ContextLock is a CLI on PyPI that scans coding-agent configuration for hard-coded credentials, unpinned MCP server packages, and hooks that download and execute code.
 
-Start with a scan to see which MCP servers, hooks, skills, scripts, settings, and instruction files the repository defines. The scanner flags patterns such as unpinned packages and broad permissions. It runs offline and treats commands and scripts as text.
+Run `agentbom scan` to see what the repository configures and which files to review. The scanner runs offline and treats commands and scripts as text. In CI, `agentbom check` also flags changes to agent files since you committed `agentbom.lock`.
 
 ## Scan a repository
 
